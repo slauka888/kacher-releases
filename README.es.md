@@ -101,6 +101,8 @@ Estas funciones existen, pero no son necesarias para descargas normales:
 
 ## Primeros pasos
 
+![Asistente de configuración en el primer inicio](screenshots/first-launch.jpg)
+
 El primer inicio ejecuta un asistente de configuración: Kacher comprueba los componentes necesarios (FFmpeg, yt-dlp y utilidades relacionadas) y ofrece descargarlos desde fuentes oficiales con verificación de suma de comprobación. Puede rechazarlo: las funciones que necesiten un componente ausente explicarán qué falta en lugar de fallar en silencio.
 
 - **Extensión del navegador:** descargue `KacherExtension.zip` de esta versión, descomprímalo, abra `chrome://extensions`, active el modo de desarrollador y elija «Cargar descomprimida». La extensión solo recopila enlaces de la página y los envía a la aplicación; no descarga nada por sí misma. Tras instalar Kacher, la misma extensión también vive en la carpeta del programa (`extension\` junto a Kacher.exe).
