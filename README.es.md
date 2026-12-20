@@ -11,6 +11,7 @@
 ## De un vistazo
 
 - Guarda vídeo, audio y directos en Windows.
+- Sección «Música»: catálogo abierto, radio por internet, biblioteca local y favoritos — solo escucha.
 - Descargas por lotes: muchos enlaces en una cola.
 - Recopila enlaces de páginas con la extensión de Chrome.
 - Transcodificación por lotes, extracción de audio y subtítulos.
