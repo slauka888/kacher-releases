@@ -103,6 +103,8 @@ These features exist but are not required for ordinary downloads:
 
 ![Setup Wizard on first launch](screenshots/first-launch.jpg)
 
+![Kacher main window](screenshots/main-window.jpg)
+
 First launch runs a Setup Wizard: Kacher checks required components (FFmpeg, yt-dlp and related helpers) and offers to download them from official sources with checksum verification. You can decline — features that need a missing component will explain what's unavailable instead of failing silently.
 
 - **Windows Firewall prompt:** on first launch Windows may ask for network access for `yggstack.exe` (the P2P transport helper). Allow it, at least for private networks, so P2P chat and file transfer work; if you decline, local features keep working but peers may be unreachable.
