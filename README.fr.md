@@ -99,6 +99,17 @@ Ces fonctions existent, mais ne sont pas nécessaires aux téléchargements ordi
 3. **Choisissez le résultat.** Qualité, format, codec et dossier sont visibles avant le départ.
 4. **Gardez le fichier.** Suivez la file et ouvrez le résultat vérifié.
 
+## Pour commencer
+
+Au premier lancement, un assistant de configuration vérifie les composants nécessaires (FFmpeg, yt-dlp et utilitaires associés) et propose de les télécharger depuis des sources officielles avec vérification de l’empreinte. Vous pouvez refuser : les fonctions qui ont besoin d’un composant manquant expliqueront honnêtement ce qui est indisponible au lieu d’échouer en silence.
+
+- **Extension du navigateur :** téléchargez `KacherExtension.zip` depuis cette version, dézippez-le, ouvrez `chrome://extensions`, activez le mode développeur et choisissez « Charger l’extension non empaquetée ». L’extension collecte uniquement les liens de la page et les envoie à l’application ; elle ne télécharge rien elle-même. Après l’installation de Kacher, la même extension se trouve aussi dans le dossier du programme (`extension\` à côté de Kacher.exe).
+- **Musique :** écoute uniquement — rien ne se télécharge depuis cette section. Choisissez votre dossier de bibliothèque locale dans Musique → Réglages de ma musique ; les favoris sont marqués d’une étoile. La radio et le catalogue ouvert nécessitent une connexion internet.
+- **Jeux :** Kacher ne fournit aucun jeu et n’inclut pas d’émulateur. Appuyez une fois sur « Télécharger l’émulateur » (Mesen, ~34 Mo, empreinte SHA256 vérifiée) ou indiquez votre propre émulateur, puis ajoutez vos propres fichiers ROM avec « Ajouter un jeu » — utilisez uniquement des fichiers pour lesquels vous avez les droits. Certaines ROM et régions peuvent ne pas fonctionner ; la PS2 nécessite en plus votre propre fichier BIOS, que Kacher ne télécharge jamais.
+- **Cinéma :** la section peut lancer un serveur multimédia sur votre propre PC. Kacher propose de télécharger le serveur (Lampac, AGPL-3.0) depuis sa source officielle uniquement après votre confirmation (empreinte vérifiée), ou de connecter votre serveur existant par adresse dans les réglages. Le serveur intégré n’écoute que sur votre ordinateur, et les modules pour adultes sont désactivés par défaut.
+- **Récepteur Android TV :** l’APK se trouve dans cette version (`kacher-receiver.apk`) et, après l’installation de Kacher, dans `<dossier d’installation>\resources\android-receiver\`. Copiez-le sur votre téléviseur ou téléphone (clé USB ou partage réseau), autorisez les installations de sources inconnues, installez-le et ouvrez-le une fois. Les deux appareils doivent être sur le même réseau domestique : choisissez votre téléviseur dans Kacher (section Cast/TV) et confirmez l’appairage sur l’écran du téléviseur. Les mises à jour suivantes peuvent être envoyées directement par Kacher — sans câble.
+- **Éditeur et Batch :** nécessitent FFmpeg (l’assistant propose la version officielle). L’accélération GPU est optionnelle : sans GPU ni pilote pris en charge, l’encodage utilise le processeur.
+
 ## Offres
 
 | Offre | Téléchargements | Qualité | Directs | En parallèle |
