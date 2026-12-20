@@ -8,6 +8,14 @@
 
 ![Kacher — descargador de vídeo y audio para Windows](https://kacher.vercel.app/static/brand/kacher-app-icon.png)
 
+## Novedades de la 2.7.1
+
+- Nueva sección «Música»: catálogo abierto, radio por internet, biblioteca local y favoritos — solo escucha.
+- Reproducción y búsqueda más suaves en «Cine» y «Música», incluso en transmisiones de duración desconocida.
+- Chat P2P mejorado: enlaces de archivos más claros e historial que se conserva tras reiniciar.
+- Lotes (Batch): errores más claros en flujos RAW y botón directo al SDK oficial del proveedor.
+
+
 ## De un vistazo
 
 - Guarda vídeo, audio y directos en Windows.
