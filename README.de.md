@@ -103,6 +103,8 @@ Diese Funktionen sind vorhanden, aber für normale Downloads nicht nötig:
 
 ![Setup-Assistent beim ersten Start](screenshots/first-launch.jpg)
 
+![Kacher-Hauptfenster](screenshots/main-window.jpg)
+
 Beim ersten Start läuft ein Setup-Assistent: Kacher prüft erforderliche Komponenten (FFmpeg, yt-dlp und zugehörige Helfer) und bietet an, sie von offiziellen Quellen mit Prüfsummenprüfung herunterzuladen. Ablehnen ist möglich — Funktionen mit fehlender Komponente erklären dann ehrlich, was nicht verfügbar ist, statt still zu scheitern.
 
 - **Windows-Firewall-Abfrage:** beim ersten Start fragt Windows eventuell nach Netzwerkzugriff für `yggstack.exe` (P2P-Transporthelfer). Erlauben Sie es, mindestens für private Netzwerke, damit P2P-Chat und Dateiübertragung funktionieren; bei Ablehnung laufen lokale Funktionen weiter, Peers können aber unerreichbar sein.
