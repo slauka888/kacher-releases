@@ -101,6 +101,8 @@ Ces fonctions existent, mais ne sont pas nécessaires aux téléchargements ordi
 
 ## Pour commencer
 
+![Assistant de configuration au premier lancement](screenshots/first-launch.jpg)
+
 Au premier lancement, un assistant de configuration vérifie les composants nécessaires (FFmpeg, yt-dlp et utilitaires associés) et propose de les télécharger depuis des sources officielles avec vérification de l’empreinte. Vous pouvez refuser : les fonctions qui ont besoin d’un composant manquant expliqueront honnêtement ce qui est indisponible au lieu d’échouer en silence.
 
 - **Extension du navigateur :** téléchargez `KacherExtension.zip` depuis cette version, dézippez-le, ouvrez `chrome://extensions`, activez le mode développeur et choisissez « Charger l’extension non empaquetée ». L’extension collecte uniquement les liens de la page et les envoie à l’application ; elle ne télécharge rien elle-même. Après l’installation de Kacher, la même extension se trouve aussi dans le dossier du programme (`extension\` à côté de Kacher.exe).
