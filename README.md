@@ -101,6 +101,8 @@ These features exist but are not required for ordinary downloads:
 
 ## Getting started
 
+![Setup Wizard on first launch](screenshots/first-launch.jpg)
+
 First launch runs a Setup Wizard: Kacher checks required components (FFmpeg, yt-dlp and related helpers) and offers to download them from official sources with checksum verification. You can decline — features that need a missing component will explain what's unavailable instead of failing silently.
 
 - **Browser extension:** download `KacherExtension.zip` from this release, unzip it, open `chrome://extensions`, enable Developer mode and choose "Load unpacked". The extension only collects links from a page and sends them to the app; it downloads nothing by itself. After installing Kacher, the same extension also lives in the app folder (`extension\` next to Kacher.exe).
