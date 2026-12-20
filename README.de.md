@@ -11,6 +11,7 @@
 ## Auf einen Blick
 
 - Video, Audio und Livestreams unter Windows speichern.
+- Bereich „Musik“: offener Katalog, Internetradio, lokale Bibliothek und Favoriten — nur Anhören.
 - Batch-Downloads: viele Links in einer Warteschlange.
 - Links mit der Chrome-Erweiterung von Webseiten sammeln.
 - Batch-Transkodierung, Audio-Extraktion und Untertitel.
