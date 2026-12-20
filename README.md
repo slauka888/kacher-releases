@@ -11,6 +11,7 @@
 ## At a glance
 
 - Download video, audio and live streams on Windows.
+- Music section: open catalog, internet radio, local library and favorites — listening only.
 - Batch downloads: many links in one queue.
 - Collect page links with the Chrome extension.
 - Batch transcoding, audio extraction and subtitle work.
