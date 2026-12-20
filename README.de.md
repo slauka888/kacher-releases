@@ -99,6 +99,17 @@ Diese Funktionen sind vorhanden, aber für normale Downloads nicht nötig:
 3. **Ergebnis wählen.** Qualität, Format, Codec und Ordner sind vor dem Start sichtbar.
 4. **Datei behalten.** Warteschlange verfolgen und das geprüfte Ergebnis öffnen.
 
+## Erste Schritte
+
+Beim ersten Start läuft ein Setup-Assistent: Kacher prüft erforderliche Komponenten (FFmpeg, yt-dlp und zugehörige Helfer) und bietet an, sie von offiziellen Quellen mit Prüfsummenprüfung herunterzuladen. Ablehnen ist möglich — Funktionen mit fehlender Komponente erklären dann ehrlich, was nicht verfügbar ist, statt still zu scheitern.
+
+- **Browser-Erweiterung:** `KacherExtension.zip` aus diesem Release herunterladen, entpacken, `chrome://extensions` öffnen, Entwicklermodus einschalten und „Entpackt laden“ wählen. Die Erweiterung sammelt nur Links von der Seite und schickt sie an die App — sie lädt selbst nichts herunter. Nach der Kacher-Installation liegt dieselbe Erweiterung auch im Programmordner (`extension\` neben Kacher.exe).
+- **Musik:** nur Anhören — aus diesem Bereich wird nichts heruntergeladen. Wählen Sie Ihren lokalen Bibliotheksordner unter Musik → Meine Musik Einstellungen; Favoriten sind mit einem Stern markiert. Radio und offener Katalog brauchen eine Internetverbindung.
+- **Spiele:** Kacher liefert keine Spiele und enthält keinen Emulator. Einmal „Emulator herunterladen“ drücken (Mesen, ~34 MB, mit SHA256-Prüfung) oder einen eigenen Emulator angeben, dann eigene ROM-Dateien mit „Spiel hinzufügen“ ergänzen — verwenden Sie nur Dateien, an denen Sie Rechte haben. Manche ROMs und Regionen laufen eventuell nicht; PS2 braucht zusätzlich Ihre eigene BIOS-Datei — Kacher lädt niemals ein BIOS herunter.
+- **Kino:** Der Bereich kann einen Medienserver auf Ihrem eigenen PC starten. Kacher bietet an, den Server (Lampac, AGPL-3.0) erst nach Ihrer Bestätigung von der offiziellen Quelle zu laden (Prüfsumme wird geprüft), oder Ihren vorhandenen Server per Adresse in den Einstellungen zu verbinden. Der eingebaute Server lauscht nur auf Ihrem Computer, und 18+-Module sind standardmäßig aus.
+- **Android-TV-Empfänger:** Die APK liegt in diesem Release (`kacher-receiver.apk`) und nach der Kacher-Installation unter `<Installationsordner>\resources\android-receiver\`. Kopieren Sie sie auf TV oder Handy (USB-Stick oder Netzfreigabe), erlauben Sie Installationen aus unbekannten Quellen, installieren Sie sie und öffnen Sie sie einmal. Beide Geräte müssen im selben Heimnetz sein: Wählen Sie Ihren Fernseher in Kacher (Bereich Cast/TV) und bestätigen Sie die Kopplung auf dem TV-Bildschirm. Spätere Updates kann Kacher selbst senden — ganz ohne Kabel.
+- **Editor und Batch:** brauchen FFmpeg (der Assistent bietet den offiziellen Build an). GPU-Beschleunigung ist optional — ohne unterstützte GPU und Treiber kodiert die CPU.
+
 ## Tarife
 
 | Tarif | Downloads | Qualität | Livestreams | Parallel |
