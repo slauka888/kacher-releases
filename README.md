@@ -99,6 +99,17 @@ These features exist but are not required for ordinary downloads:
 3. **Choose the result.** Quality, format, codec and folder are visible before the job starts.
 4. **Keep the file.** Follow the queue and open the verified output.
 
+## Getting started
+
+First launch runs a Setup Wizard: Kacher checks required components (FFmpeg, yt-dlp and related helpers) and offers to download them from official sources with checksum verification. You can decline — features that need a missing component will explain what's unavailable instead of failing silently.
+
+- **Browser extension:** download `KacherExtension.zip` from this release, unzip it, open `chrome://extensions`, enable Developer mode and choose "Load unpacked". The extension only collects links from a page and sends them to the app; it downloads nothing by itself. After installing Kacher, the same extension also lives in the app folder (`extension\` next to Kacher.exe).
+- **Music:** listening only — nothing is downloaded from the Music section. Choose your local library folder in Music → My Music settings; favorites are marked with a star. Radio and the open catalog need an internet connection.
+- **Games:** Kacher does not ship games and does not include an emulator. Press "Download emulator" once (Mesen, ~34 MB, checksum verified) or point Kacher to your own emulator, then add your own ROM files with "Add game" — use only files you have the right to use. Some ROMs and regions may not run; PS2 emulation additionally requires your own BIOS file, which Kacher never downloads.
+- **Cinema:** the section can run a media server on your own PC. Kacher offers to download the server (Lampac, AGPL-3.0) from its official source only after your confirmation (checksum verified), or connect your existing server by address in settings. The built-in server listens on your computer only, and adult modules are off by default.
+- **Android TV receiver:** the APK is in this release (`kacher-receiver.apk`) and, after installing Kacher, in `<install folder>\resources\android-receiver\`. Copy it to your TV or phone (USB flash drive or network share), allow installs from unknown sources, install it and open it once. Both devices must then be on the same home network: choose your TV in Kacher (Cast/TV section) and confirm the pairing prompt on the TV screen. Later updates can be pushed from Kacher itself — no cables needed.
+- **Editor and Batch:** need FFmpeg (the wizard offers the official build). GPU acceleration is optional — without a supported GPU and driver, encoding falls back to the CPU.
+
 ## Plans
 
 | Plan | Downloads | Quality | Live streams | Parallel |
