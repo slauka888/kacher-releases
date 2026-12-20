@@ -101,6 +101,8 @@ Diese Funktionen sind vorhanden, aber für normale Downloads nicht nötig:
 
 ## Erste Schritte
 
+![Setup-Assistent beim ersten Start](screenshots/first-launch.jpg)
+
 Beim ersten Start läuft ein Setup-Assistent: Kacher prüft erforderliche Komponenten (FFmpeg, yt-dlp und zugehörige Helfer) und bietet an, sie von offiziellen Quellen mit Prüfsummenprüfung herunterzuladen. Ablehnen ist möglich — Funktionen mit fehlender Komponente erklären dann ehrlich, was nicht verfügbar ist, statt still zu scheitern.
 
 - **Browser-Erweiterung:** `KacherExtension.zip` aus diesem Release herunterladen, entpacken, `chrome://extensions` öffnen, Entwicklermodus einschalten und „Entpackt laden“ wählen. Die Erweiterung sammelt nur Links von der Seite und schickt sie an die App — sie lädt selbst nichts herunter. Nach der Kacher-Installation liegt dieselbe Erweiterung auch im Programmordner (`extension\` neben Kacher.exe).
