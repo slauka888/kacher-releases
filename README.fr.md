@@ -103,6 +103,8 @@ Ces fonctions existent, mais ne sont pas nécessaires aux téléchargements ordi
 
 ![Assistant de configuration au premier lancement](screenshots/first-launch.jpg)
 
+![Fenêtre principale de Kacher](screenshots/main-window.jpg)
+
 Au premier lancement, un assistant de configuration vérifie les composants nécessaires (FFmpeg, yt-dlp et utilitaires associés) et propose de les télécharger depuis des sources officielles avec vérification de l’empreinte. Vous pouvez refuser : les fonctions qui ont besoin d’un composant manquant expliqueront honnêtement ce qui est indisponible au lieu d’échouer en silence.
 
 - **Invite du pare-feu Windows :** au premier lancement, Windows peut demander l’accès réseau pour `yggstack.exe` (assistant de transport P2P). Autorisez-le, au moins pour les réseaux privés, pour que le chat P2P et le transfert de fichiers fonctionnent ; si vous refusez, les fonctions locales continuent de marcher, mais les pairs peuvent être injoignables.
