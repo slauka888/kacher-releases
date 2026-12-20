@@ -11,6 +11,7 @@
 ## En bref
 
 - Vidéo, audio et directs sous Windows.
+- Section « Musique » : catalogue ouvert, radio internet, bibliothèque locale et favoris — écoute uniquement.
 - Téléchargements par lots : plusieurs liens dans une file.
 - Collecte de liens de page avec l’extension Chrome.
 - Transcodage par lots, extraction audio et sous-titres.
