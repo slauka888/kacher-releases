@@ -103,6 +103,8 @@ Estas funciones existen, pero no son necesarias para descargas normales:
 
 ![Asistente de configuración en el primer inicio](screenshots/first-launch.jpg)
 
+![Ventana principal de Kacher](screenshots/main-window.jpg)
+
 El primer inicio ejecuta un asistente de configuración: Kacher comprueba los componentes necesarios (FFmpeg, yt-dlp y utilidades relacionadas) y ofrece descargarlos desde fuentes oficiales con verificación de suma de comprobación. Puede rechazarlo: las funciones que necesiten un componente ausente explicarán qué falta en lugar de fallar en silencio.
 
 - **Aviso del Firewall de Windows:** en el primer inicio Windows puede pedir acceso a la red para `yggstack.exe` (ayudante de transporte P2P). Permítalo, al menos para redes privadas, para que funcionen el chat P2P y la transferencia de archivos; si lo cancela, las funciones locales siguen funcionando, pero los pares pueden quedar inaccesibles.
