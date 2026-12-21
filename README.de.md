@@ -8,12 +8,13 @@
 
 ![Kacher — Video- und Audio-Downloader für Windows](https://kacher.vercel.app/static/brand/kacher-app-icon.png)
 
-## Neu in 2.7.1
+## Neu in 2.7.2
 
-- Neuer Bereich „Musik“: offener Katalog, Internetradio, lokale Bibliothek und Favoriten — nur Anhören.
-- Ruhigere Wiedergabe und Navigation in „Filme“ und „Musik“, auch bei Streams unbekannter Dauer.
-- Verbesserter P2P-Chat: klarere Dateilinks und Verlauf, der Neustarts überdauert.
-- Batch: klarere Fehler bei RAW-Abläufen und Klick-Link zum offiziellen SDK des Anbieters.
+- Helles Thema: offene Fenster werden direkt neu eingefärbt, mit besserem Kontrast.
+- Filme: Der Proxy-Pool wird vor der Nutzung geprüft; die Kopfzeile zeigt aktuellen Proxy und Netzwerkstatus.
+- TV-Übertragung: Nach einer Wiederverbindung läuft die Wiedergabe von der letzten Position weiter statt neu zu starten.
+- Flüssigere Bedienung in Filme und Musik: weniger Ruckeln beim Scrollen, Laden von Sendern und Ziehen.
+- Klarere RAW-/Batch-Hinweise und Benachrichtigungen sowie kleinere Korrekturen.
 
 
 ## Auf einen Blick
