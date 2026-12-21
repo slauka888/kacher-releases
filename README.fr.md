@@ -13,6 +13,7 @@
 - Chat P2P : les liens dans les messages sont cliquables et s’ouvrent dans le navigateur ; les fichiers se publient directement depuis le chat avec envoi automatique du lien.
 - Fichiers : liens partagés avec titre, description, expiration et visibilité ; état de téléchargement plus clair ; fichiers, catalogue et voix ne passent pas par le relais serveur.
 - Groupes et amis : les membres du groupe s’affichent à côté de la conversation et les lignes d’amis sont plus compactes.
+- Accès depuis la Russie : le site et la page de téléchargement de Kacher sont disponibles sur kacher.dpdns.org.
 - Éditeur et Cinéma : chronologie adaptée au zoom, déplacement des clips V1 et actions au clic droit, sélection directe des épisodes et fenêtre de téléchargement corrigée.
 - Catalogue de jeux, reconnexion plus stable et améliorations d’interface.
 

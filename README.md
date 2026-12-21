@@ -13,6 +13,7 @@
 - P2P chat: links in messages are clickable and open in your browser, and files can be published straight from the chat with automatic link sending.
 - Files: shared links with title, description, expiry and visibility; clearer download status; file data, catalog and voice stay off the server relay.
 - Chat groups and friends: group members appear next to the conversation, friend rows are more compact.
+- Website access: the Kacher website and download page are now reachable from Russia at kacher.dpdns.org.
 - Editor and Movies: zoom-adaptive timeline, V1 clip dragging and right-click actions, direct episode picker and fixed download dialog.
 - Games catalog, reconnection stability and interface polish.
 
