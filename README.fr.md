@@ -8,13 +8,13 @@
 
 ![Kacher — téléchargeur vidéo et audio pour Windows](https://kacher.vercel.app/static/brand/kacher-app-icon.png)
 
-## Nouveautés de la 2.7.2
+## Nouveautés de la 2.7.3
 
-- Thème clair : les fenêtres ouvertes sont recolorées sur place, avec un meilleur contraste.
-- Cinéma : le pool de proxys est vérifié avant utilisation et l’en-tête affiche le proxy et l’état réseau actuels.
-- Diffusion TV : après reconnexion, la lecture reprend à la dernière position au lieu de recommencer.
-- Cinéma et Musique plus fluides : moins de saccades au défilement, au chargement des chaînes et au glissement.
-- Indications RAW/Batch et notifications plus claires, avec des correctifs mineurs.
+- Chat P2P : les liens dans les messages sont cliquables et s’ouvrent dans le navigateur ; les fichiers se publient directement depuis le chat avec envoi automatique du lien.
+- Fichiers : liens partagés avec titre, description, expiration et visibilité ; état de téléchargement plus clair ; fichiers, catalogue et voix ne passent pas par le relais serveur.
+- Groupes et amis : les membres du groupe s’affichent à côté de la conversation et les lignes d’amis sont plus compactes.
+- Éditeur et Cinéma : chronologie adaptée au zoom, déplacement des clips V1 et actions au clic droit, sélection directe des épisodes et fenêtre de téléchargement corrigée.
+- Catalogue de jeux, reconnexion plus stable et améliorations d’interface.
 
 
 ## En bref
